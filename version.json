@@ -1,0 +1,8 @@
+{
+  "version": "3.2.1",
+  "critical": false,
+  "changelog": [
+    "3.2.1: Indbygget opdateringstjek: serverkonsollen og admins får besked, når en ny version er ude"
+  ],
+  "download": "https://komadev.dk"
+}

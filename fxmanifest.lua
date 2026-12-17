@@ -5,7 +5,8 @@ lua54 'yes'
 name 'kd_tortur'
 author 'Koma Development · komadev.dk'
 description 'KD-Tortur - the "By the Book" torture chair from the mission, with trolley, tools, pulse and flatline (ESX / QBCore / Qbox)'
-version '3.2.0'
+version '3.2.1'
+distribution 'free' -- free (MIT, GitHub) | paid (Tebex) | koma-club (Koma Club only, never on GitHub)
 repository 'https://github.com/OnkelKoma/KD-Tortur'
 
 shared_scripts {
@@ -26,12 +27,14 @@ client_scripts {
     'client/admin.lua',
     'client/tuner.lua',
     'client/main.lua',
+    'client/version.lua',
 }
 
 server_scripts {
     '@oxmysql/lib/MySQL.lua',
     'server/bridge.lua',
     'server/main.lua',
+    'server/version.lua',
 }
 
 dependencies {

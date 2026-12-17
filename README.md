@@ -163,6 +163,10 @@ server/main.lua     database, sessions, validation, commands
 
 ---
 
+## What's new in 3.2.1
+
+- Built-in update check: the server console and admins are told when a new version is out
+
 ## 📜 Changelog
 
 **3.2.0**
